@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Shreevatsan - Portfolio
 
-## Getting Started
+A modern, professional portfolio website built with Next.js, Tailwind CSS, and Framer Motion. Showcasing projects, skills, and experience as a Full Stack Developer.
 
-First, run the development server:
+**Live Site:** https://shreevatsan-portfolio.vercel.app/
+
+## Features
+
+- **Responsive Design** - Works seamlessly on desktop, tablet, and mobile
+- **Smooth Animations** - Framer Motion for elegant entrance animations and scroll effects
+- **Dark Theme** - Professional monochrome black & white design with smooth gradients
+- **Interactive Navigation** - Sticky header with smooth scroll navigation
+- **Project Showcase** - 6 featured projects with descriptions and live links
+- **Skills Section** - 4 main categories (Frontend, Backend, Database, DevOps) + 10 additional skills
+- **Contact Form** - Fully functional contact section with email and location info
+- **SEO Optimized** - Meta tags and proper page titles for search engines
+
+## Tech Stack
+
+- **Framework:** Next.js 13+ (App Router)
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **UI Components:** shadcn/ui (Card, Button)
+- **Icons:** Lucide React
+- **Deployment:** Vercel
+
+## Quick Start
 
 ```bash
+git clone https://github.com/Shreevatsan-S/Portfolio.git
+cd Portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see your portfolio.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Sections
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Hero** - Profile picture, name, subtitle, contact buttons
+2. **About** - Background and experience highlights
+3. **Skills** - Categorized technical skills and tools
+4. **Projects** - Featured work with descriptions and links
+5. **Contact** - Contact form and direct contact information
+6. **Footer** - Social links and copyright
 
-## Learn More
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+Deployed on **Vercel**. Every push to GitHub automatically triggers a new deployment.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Email:** ssshreevatsan2k@gmail.com
+- **LinkedIn:** [Shreevatsan Sudarsan](https://www.linkedin.com/in/shreevatsan-sudarsan-6965352b4/)
+- **GitHub:** [Shreevatsan-S](https://github.com/Shreevatsan-S)
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Made with ❤️ by Shreevatsan**
