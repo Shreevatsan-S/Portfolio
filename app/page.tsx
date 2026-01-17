@@ -64,7 +64,7 @@ export default function Portfolio() {
             </div>
             <span className="hidden sm:inline">Shreevatsan Sithu Sudarsan</span>
           </motion.a>
-          
+
           {/* Desktop Navigation */}
           <motion.div
             initial={{ opacity: 0 }}
@@ -119,8 +119,8 @@ export default function Portfolio() {
       {/* Add padding to account for fixed nav */}
       <div className="pt-20">
       </div>
-      
-      
+
+
       {/* Hero Section */}
       <section className="min-h-screen flex items-center justify-center px-6 py-20" id="hero">
         <motion.div
@@ -136,8 +136,8 @@ export default function Portfolio() {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="mb-8"
           >
-            <img 
-              src="ShreevatsanPic.jpg" 
+            <img
+              src="ShreevatsanPic.jpg"
               alt="Profile"
               className="w-48 h-48 rounded-full mx-auto border-4 border-white object-cover"
             />
@@ -151,7 +151,7 @@ export default function Portfolio() {
           >
             Shreevatsan Sithu Sudarsan
           </motion.h1>
-          
+
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -208,7 +208,7 @@ export default function Portfolio() {
       </section>
 
       <div className="max-w-6xl mx-auto px-6 space-y-24 pb-20">
-        
+
         {/* About Section */}
         <motion.section
           id="about"
@@ -223,10 +223,11 @@ export default function Portfolio() {
           </h2>
           <div className="max-w-3xl mx-auto space-y-6">
             <p className="text-gray-300 text-base md:text-lg leading-relaxed">
-              I'm a passionate Computer Science & Engineering student at Amrita University, Bangalore, with a deep interest in backend development and distributed systems. My journey in programming began with curiosity and has evolved into a dedication to creating robust, scalable solutions.
-            </p>
-            <p className="text-gray-300 text-lg leading-relaxed">
-              Recently interned at Ather Energy, where I helped deliver a supplier-vendor portal that went live within three weeks. I believe in the power of clean code, efficient algorithms, and continuous learning. My approach to problem-solving combines analytical thinking with creative solutions, always striving to build software that makes a meaningful impact.
+              I am a Computer Science undergraduate at Amrita Vishwa Vidyapeetham who enjoys building and shipping production-ready software and learning how real systems work. My current interests are in scalable web systems, backend engineering, data-driven applications, and application security.
+
+              I recently worked as a Software Engineer Intern at Ather Energy, where I helped deliver a supplier-vendor portal that went live within three weeks. I worked on Next.js development, REST API integration, authentication systems, and production deployments, while following OWASP Top 10 security guidelines and fixing security issues with guidance from backend and cross-functional teams.
+
+              Earlier, I served as a Project Lead Developer at Raja Educational Academy, leading a small team to build a full-stack platform using React.js, Node.js, and MongoDB to support secure, real-time academic operations. I have also published IEEE research papers in distributed systems and databases and hold the AWS Cloud Foundations certification,
             </p>
           </div>
         </motion.section>
@@ -385,9 +386,9 @@ export default function Portfolio() {
                     <h3 className="text-xl font-semibold text-white group-hover:text-gray-300 transition-colors tracking-tight">
                       SchemaVerse
                     </h3>
-                    <a 
-                      href="https://dbms-inky.vercel.app" 
-                      target="_blank" 
+                    <a
+                      href="https://dbms-inky.vercel.app"
+                      target="_blank"
                       rel="noopener noreferrer"
                       className="flex items-center gap-1 text-xs text-gray-400 hover:text-white transition-colors"
                     >
@@ -424,7 +425,7 @@ export default function Portfolio() {
                     Secure File Sharing Platform
                   </h3>
                   <p className="text-gray-400 text-sm md:text-base leading-relaxed">
-                    End-to-end encrypted file sharing system with advanced security features including AES encryption, 
+                    End-to-end encrypted file sharing system with advanced security features including AES encryption,
                     secure authentication, and role-based access control.
                   </p>
                   <div className="flex flex-wrap gap-2">
@@ -452,7 +453,7 @@ export default function Portfolio() {
                     Real-Time Analytics Dashboard
                   </h3>
                   <p className="text-gray-400 text-sm md:text-base leading-relaxed">
-                    Interactive data visualization dashboard with real-time analytics, featuring custom charts, 
+                    Interactive data visualization dashboard with real-time analytics, featuring custom charts,
                     data processing pipelines, and predictive insights using machine learning.
                   </p>
                   <div className="flex flex-wrap gap-2">
@@ -480,7 +481,7 @@ export default function Portfolio() {
                     Microservices E-Commerce Platform
                   </h3>
                   <p className="text-gray-400 text-sm md:text-base leading-relaxed">
-                    Scalable e-commerce platform built with microservices architecture, featuring containerized services, 
+                    Scalable e-commerce platform built with microservices architecture, featuring containerized services,
                     API gateway, service discovery, and distributed transaction management.
                   </p>
                   <div className="flex flex-wrap gap-2">
@@ -569,18 +570,18 @@ export default function Portfolio() {
                   <div className="space-y-4">
                     <h3 className="text-xl font-semibold text-white mb-4">Quick Message</h3>
                     <div className="space-y-3">
-                      <input 
-                        type="text" 
-                        placeholder="Your Name" 
+                      <input
+                        type="text"
+                        placeholder="Your Name"
                         className="w-full px-4 py-3 bg-zinc-800 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-white transition-colors"
                       />
-                      <input 
-                        type="email" 
-                        placeholder="Your Email" 
+                      <input
+                        type="email"
+                        placeholder="Your Email"
                         className="w-full px-4 py-3 bg-zinc-800 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-white transition-colors"
                       />
-                      <textarea 
-                        placeholder="Your Message" 
+                      <textarea
+                        placeholder="Your Message"
                         rows={4}
                         className="w-full px-4 py-3 bg-zinc-800 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-white transition-colors resize-none"
                       ></textarea>
